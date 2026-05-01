@@ -1,0 +1,145 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Pagina Inicial</title>
+    <link rel="stylesheet" href="paginainicial.css">
+    <link rel="stylesheet" href="animacoes.css">
+    <style>
+        #contato {
+            margin-top: 200px;
+            padding-top: 100px;
+            border-top: 0.1px solid #ccc;
+        }
+        #contato h2 {
+            font-size: 28px;
+        }
+        footer {
+            margin-top: 250px;
+            padding:    10px;
+            border-top: 0.1px solid #ccc;
+            text-align: center;
+            color: #666;
+            font-size: 12px;
+        }
+        section {
+            font-size: 30px;
+        }
+    </style>
+</head>
+<body>
+
+    <nav>
+        <ul>
+            <li class="dropdown">
+                <a href="paginainicial.html" class="active">Home ▼</a>
+                <ul class="dropdown-menu">
+                    <li><a href="#Home">Bem-vindo</a></li>
+                    <li><a href="#Sobre o site">Sobre o Site</a></li>
+                    <li><a href="#faq">Perguntas Frequentes</a></li>
+                    <li><a href="#mapa">Localização</a></li>
+                </ul>
+            </li>
+            <li><a href="home.html">Sobre</a></li>
+            <li><a href="relatosmedicosdejesus.html">Relatos Médicos</a></li>
+            <li><a href="sugestaodefilmes.html">Filmes</a></li>
+            <li><a href="#contato">Contatos</a></li>
+        </ul>
+    </nav>
+
+    <section id="Home">
+        <h1>Bem vindo a defesa da fé</h1>
+        <p>O objetivo deste site é defender a fé cristã por meio da exposição clara, fundamentada e responsável da verdade bíblica.</p>
+    </section>
+    <section id="Sobre o site">
+        <h2>Sobre o site </h2>
+        <p>Criei este site com o objetivo de defender a fé cristã, apresentar a solidez da Bíblia e expor, com clareza, os fundamentos do cristianismo. A proposta é oferecer um espaço voltado à apologética cristã, ao ensino bíblico e à reflexão séria sobre a verdade revelada nas Escrituras.
+
+Este projeto surgiu do desejo de mostrar que a fé cristã possui base, coerência e profundidade. A Bíblia não deve ser tratada de forma superficial, mas estudada, compreendida e anunciada com responsabilidade. Por isso, o site foi desenvolvido para reunir conteúdos que expliquem doutrinas, respondam questionamentos e reforcem a confiança na Palavra de Deus.
+
+Mais do que apenas discutir ideias, este site busca afirmar a centralidade de Cristo, a autoridade das Escrituras e a importância de uma fé bem fundamentada. O propósito é contribuir para que mais pessoas conheçam melhor a mensagem bíblica e entendam que o cristianismo não se sustenta em emoção passageira, mas em verdade, convicção e fundamento.
+
+Assim, este site representa um compromisso com a defesa da fé cristã, com a valorização da Bíblia e com a divulgação de conteúdos que edifiquem, instruam e conduzam as pessoas a uma compreensão mais séria da verdade cristã.</p>
+    </section>
+
+   <section id="faq">
+    <h2>Perguntas Frequentes</h2>
+    
+    <div class="faq-item">
+        <input type="checkbox" id="faq1" class="faq-toggle">
+        <label for="faq1" class="faq-question">
+            <span>Qual é o objetivo deste site?</span>
+            <span class="faq-icon">▼</span>
+        </label>
+        <div class="faq-answer">
+            Este site foi criado com o objetivo de defender a fé cristã através de conteúdo bem fundamentado, incluindo relatos médicos sobre Jesus, sugestões de filmes e discussões teológicas profundas.
+        </div>
+    </div>
+
+    <div class="faq-item">
+        <input type="checkbox" id="faq2" class="faq-toggle">
+        <label for="faq2" class="faq-question">
+            <span>Como posso entrar em contato?</span>
+            <span class="faq-icon">▼</span>
+        </label>
+        <div class="faq-answer">
+            Você pode entrar em contato através do formulário na seção de contatos abaixo. Basta preencher seu nome, e-mail e mensagem.
+        </div>
+    </div>
+
+   </section>
+
+   <section id="mapa">
+    <h2>Nossa Localização</h2>
+    <div class="mapa-container">
+        <iframe src="https://maps.google.com/maps?q=Alameda%20Doutor%20Carlito%20von%20Schilgen%20145%2C%20Vit%C3%B3ria%20ES&t=&z=17&ie=UTF8&iwloc=&output=embed" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+    </div>
+    
+    <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(250px, 1fr)); gap: 30px; margin-top: 40px; text-align: center;">
+        <div class="card">
+            <h3>📍 Localização</h3>
+            <p>Vitória, ES</p>
+        </div>
+        <div class="card">
+            <h3>📧 Email</h3>
+            <p><a href="mailto:contato@defensadafe.com" style="color: #667eea; text-decoration: none;">contato@defensadafe.com</a></p>
+        </div>
+        <div class="card">
+            <h3>💬 Redes Sociais</h3>
+            <p>Siga-nos para mais conteúdo</p>
+        </div>
+    </div>
+   </section>
+
+   <section id="contato">
+    <h2>Entre em contato</h2>
+    <form>
+        <div class="form-group">
+            <label for="nome">Nome *</label>
+            <input type="text" id="nome" name="nome" placeholder="Digite seu nome completo" required>
+        </div>
+
+        <div class="form-group">
+            <label for="email">E-mail *</label>
+            <input type="email" id="email" name="email" placeholder="seu.email@example.com" required>
+        </div>
+
+        <div class="form-group">
+            <label for="mensagem">Mensagem *</label>
+            <textarea name="mensagem" id="mensagem" placeholder="Escreva sua mensagem aqui (mínimo 10 caracteres)..." required></textarea>
+        </div>
+
+        <button type="submit">Enviar Mensagem</button>
+        <button type="reset" style="background-color: #95a5a6; margin-left: 10px;">Limpar</button>
+
+    </form>
+
+
+   </section>
+
+    <footer>
+        <p>Copyright © 2026 Defesa da Fé. Todos os direitos reservados.</p>
+    </footer>
+</body>
+</html>
