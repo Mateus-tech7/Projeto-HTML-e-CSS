@@ -6,6 +6,7 @@
     <title>Pagina Inicial</title>
     <link rel="stylesheet" href="paginainicial.css">
     <link rel="stylesheet" href="animacoes.css">
+    <link rel="stylesheet" href="dark-mode.css">
     <style>
         #contato {
             margin-top: 200px;
@@ -29,21 +30,14 @@
     </style>
 </head>
 <body>
+    <button id="darkModeToggle">🌙 Escuro</button>
 
     <nav>
         <ul>
-            <li class="dropdown">
-                <a href="paginainicial.html" class="active">Home ▼</a>
-                <ul class="dropdown-menu">
-                    <li><a href="#Home">Bem-vindo</a></li>
-                    <li><a href="#Sobre o site">Sobre o Site</a></li>
-                    <li><a href="#faq">Perguntas Frequentes</a></li>
-                    <li><a href="#mapa">Localização</a></li>
-                </ul>
-            </li>
+            <li><a href="paginainicial.html" class="active">Home</a></li>
             <li><a href="home.html">Sobre</a></li>
-            <li><a href="relatosmedicosdejesus.html">Relatos Médicos</a></li>
-            <li><a href="sugestaodefilmes.html">Filmes</a></li>
+            <li><a href="apologetica.html">Apologética</a></li>
+            <li><a href="conteudos-recomendados.html">Extras</a></li>
             <li><a href="#contato">Contatos</a></li>
         </ul>
     </nav>
@@ -52,6 +46,9 @@
         <h1>Bem vindo a defesa da fé</h1>
         <p>O objetivo deste site é defender a fé cristã por meio da exposição clara, fundamentada e responsável da verdade bíblica.</p>
     </section>
+
+
+
     <section id="Sobre o site">
         <h2>Sobre o site </h2>
         <p>Criei este site com o objetivo de defender a fé cristã, apresentar a solidez da Bíblia e expor, com clareza, os fundamentos do cristianismo. A proposta é oferecer um espaço voltado à apologética cristã, ao ensino bíblico e à reflexão séria sobre a verdade revelada nas Escrituras.
@@ -112,9 +109,20 @@ Assim, este site representa um compromisso com a defesa da fé cristã, com a va
     </div>
    </section>
 
+   <section id="quiz" class="quiz-section">
+    <div id="quizStart">
+        <h2>Quiz Interativo</h2>
+        <p>Teste seus conhecimentos sobre temas cristãos! Este quiz é uma forma divertida e educativa de aprender mais sobre a fé cristã.</p>
+        <button id="startQuizBtn" class="btn-primary">Começar Quiz</button>
+    </div>
+    <div id="quizContainer" style="display: none;">
+        <div id="quizQuestion"></div>
+    </div>
+   </section>
+
    <section id="contato">
     <h2>Entre em contato</h2>
-    <form>
+    <form id="contactForm">
         <div class="form-group">
             <label for="nome">Nome *</label>
             <input type="text" id="nome" name="nome" placeholder="Digite seu nome completo" required>
@@ -132,14 +140,18 @@ Assim, este site representa um compromisso com a defesa da fé cristã, com a va
 
         <button type="submit">Enviar Mensagem</button>
         <button type="reset" style="background-color: #95a5a6; margin-left: 10px;">Limpar</button>
-
+        
+        <div id="successMessage" style="display: none; background-color: #2ecc71; color: white; padding: 15px; margin-top: 15px; border-radius: 5px; text-align: center; font-weight: bold;">
+            ✅ Formulário enviado com sucesso!
+        </div>
     </form>
-
 
    </section>
 
     <footer>
         <p>Copyright © 2026 Defesa da Fé. Todos os direitos reservados.</p>
     </footer>
+
+    <script src="script.js"></script>
 </body>
 </html>

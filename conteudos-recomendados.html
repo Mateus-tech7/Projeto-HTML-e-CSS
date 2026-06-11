@@ -1,0 +1,315 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Conteúdos Extras</title>
+    <link rel="stylesheet" href="paginainicial.css">
+    <link rel="stylesheet" href="animacoes.css">
+    <link rel="stylesheet" href="dark-mode.css">
+    <style>
+        section {
+            padding: 40px 20px;
+            max-width: 1200px;
+            margin: 0 auto;
+        }
+
+        .tab-buttons {
+            display: flex;
+            gap: 10px;
+            margin-bottom: 30px;
+            flex-wrap: wrap;
+        }
+
+        .tab-btn {
+            padding: 12px 25px;
+            background: var(--section-bg);
+            border: 2px solid #667eea;
+            color: var(--text-color);
+            border-radius: 5px;
+            cursor: pointer;
+            font-size: 16px;
+            font-weight: 600;
+            transition: all 0.3s ease;
+        }
+
+        .tab-btn.active {
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            color: white;
+            border-color: #667eea;
+        }
+
+        .tab-btn:hover {
+            transform: translateY(-2px);
+            box-shadow: 0 4px 12px var(--shadow);
+        }
+
+        .tab-content {
+            display: none;
+        }
+
+        .tab-content.active {
+            display: block;
+        }
+
+        .content-item {
+            background: var(--section-bg);
+            padding: 25px;
+            margin: 20px 0;
+            border-radius: 8px;
+            box-shadow: 0 2px 10px var(--shadow);
+            border-left: 5px solid #667eea;
+        }
+
+        .content-item h3 {
+            color: #667eea;
+            margin-bottom: 10px;
+        }
+
+        .content-item p {
+            color: var(--text-color);
+            line-height: 1.8;
+        }
+
+        .meta-info {
+            font-size: 14px;
+            color: #999;
+            margin: 15px 0;
+            padding: 10px;
+            background: rgba(0, 0, 0, 0.05);
+            border-radius: 3px;
+        }
+
+        html[data-theme="dark"] .meta-info {
+            background: rgba(255, 255, 255, 0.05);
+        }
+
+        video {
+            width: 100%;
+            max-width: 800px;
+            height: auto;
+            border-radius: 8px;
+            margin: 20px 0;
+            box-shadow: 0 4px 15px var(--shadow);
+        }
+
+        table {
+            width: 100%;
+            border-collapse: collapse;
+            margin: 30px 0;
+            box-shadow: 0 2px 10px var(--shadow);
+            border-radius: 8px;
+            overflow: hidden;
+        }
+
+        th {
+            background-color: #667eea;
+            color: white;
+            padding: 15px;
+            text-align: left;
+            font-weight: bold;
+        }
+
+        td {
+            padding: 15px;
+            border-bottom: 1px solid var(--border-color);
+            color: var(--text-color);
+        }
+
+        tr:hover {
+            background-color: rgba(102, 126, 234, 0.1);
+        }
+
+        tr:last-child td {
+            border-bottom: none;
+        }
+
+        .img-container {
+            text-align: center;
+            margin: 30px 0;
+        }
+
+        img {
+            width: 280px;
+            height: 420px;
+            object-fit: cover;
+            margin: 15px;
+            border-radius: 8px;
+            box-shadow: 0 5px 20px var(--shadow);
+            transition: transform 0.3s;
+        }
+
+        img:hover {
+            transform: scale(1.05);
+        }
+
+        .intro-text {
+            background: var(--section-bg);
+            padding: 30px;
+            border-radius: 8px;
+            margin-bottom: 30px;
+            font-size: 16px;
+            line-height: 1.8;
+        }
+
+        .subtitle {
+            font-size: 14px;
+            color: #999;
+            margin-top: 10px;
+        }
+    </style>
+</head>
+<body>
+    <button id="darkModeToggle">🌙 Escuro</button>
+
+    <nav>
+        <ul>
+            <li class="dropdown">
+                <a href="paginainicial.html">Home</a>
+            </li>
+            <li><a href="home.html">Sobre</a></li>
+            <li><a href="apologetica.html">Apologética</a></li>
+            <li><a href="conteudos-recomendados.html" class="active">Extras</a></li>
+            <li><a href="paginainicial.html#contato">Contatos</a></li>
+        </ul>
+    </nav>
+
+    <section>
+        <h1>📚 Conteúdos Extras</h1>
+        <div class="intro-text">
+            <p>Para aprofundar sua compreensão e fé cristã, reunimos conteúdos extras que incluem relatos médicos sobre Jesus e filmes que inspiram e educam. Estes recursos complementam os argumentos apologéticos e oferecem diferentes perspectivas sobre a verdade cristã.</p>
+        </div>
+    </section>
+
+    <section>
+        <div class="tab-buttons">
+            <button class="tab-btn active" onclick="showTab('relatos')">📋 Relatos Médicos</button>
+            <button class="tab-btn" onclick="showTab('filmes')">🎬 Filmes & Séries</button>
+        </div>
+
+        <!-- RELATOS MÉDICOS -->
+        <div id="relatos" class="tab-content active">
+            <h2>Relatos Médicos de Jesus</h2>
+            
+            <div class="content-item">
+                <h3>🎥 Trecho: A Perspectiva Médica da Morte de Jesus</h3>
+                <p>Neste vídeo, analisamos os relatos bíblicos sobre a morte de Jesus sob a perspectiva clínica e médica. Professores de medicina examinam as evidências e explicam como os fatos descritos nos Evangelhos estão de acordo com a medicina moderna.</p>
+                <p class="subtitle">Fonte: "O Caso de Cristo" - análise médica e forense</p>
+                
+                <video controls width="100%">
+                    <source src="YTDown.com_YouTube_Em-defesa-de-Cristo_Media_zOLvKyMoeQw_001_720p.mp4" type="video/mp4">
+                    <source src="YTDown.com_YouTube_Em-defesa-de-Cristo_Media_zOLvKyMoeQw_001_720p.mp4" type="video/webm">
+                    Seu navegador não suporta o elemento de vídeo. 
+                    <a href="https://youtu.be/zOLvKyMoeQw?si=PhT0Nf-iW02xz0zQ">Clique aqui para assistir</a>
+                </video>
+
+                <div class="meta-info">
+                    <strong>Legendas disponíveis:</strong>
+                    Português (BR) | Espanhol | Inglês | Italiano | Francês
+                </div>
+
+                <p><strong>Por que assistir:</strong> Este relato mostra que a morte de Jesus, conforme descrito na Bíblia, é consistente com os fatos médicos conhecidos. Profissionais da saúde confirmam que os detalhes bíblicos são precisos, fortalecendo a credibilidade dos Evangelhos.</p>
+
+                <a href="necessidadedosacrificio.html" style="display: inline-block; margin-top: 15px; padding: 10px 20px; background: linear-gradient(135deg, #667eea 0%, #764ba2 100%); color: white; text-decoration: none; border-radius: 5px;">Entender o Sacrifício de Jesus →</a>
+            </div>
+
+            <div class="content-item">
+                <h3>🔬 Fonte: JAMA (Jornal da Associação Médica Americana)</h3>
+                <p>Artigo científico que examina as causas médicas da morte de Jesus Cristo, publicado em um dos jornais médicos mais respeitados do mundo. Este estudo fornece uma análise clínica detalhada dos eventos descritos na crucificação.</p>
+                <a href="https://jamanetwork.com/journals/jama/article-abstract/403315" target="_blank" style="display: inline-block; margin-top: 10px; padding: 10px 20px; background: #27ae60; color: white; text-decoration: none; border-radius: 5px;">Ver artigo científico completo →</a>
+            </div>
+        </div>
+
+        <!-- FILMES & SÉRIES -->
+        <div id="filmes" class="tab-content">
+            <h2>Filmes & Séries Recomendadas</h2>
+            
+            <p style="font-size: 16px; margin: 20px 0; line-height: 1.8;">Estas produções oferecem perspectivas profundas sobre a fé cristã, a vida de Jesus e seus apóstolos. Cada uma contribui para uma compreensão mais rica da verdade cristã através da narrativa visual.</p>
+
+            <table border="1">
+                <tr>
+                    <th>Título</th>
+                    <th>Lançamento</th>
+                    <th>Descrição</th>
+                </tr>
+                <tr>
+                    <td><strong>Paixão de Cristo</strong></td>
+                    <td>19 de Março de 2004</td>
+                    <td>As últimas 12 horas da vida de Jesus de Nazaré. Uma narrativa intensa sobre a prisão, julgamento e crucificação, mostrando o sacrifício central da fé cristã.</td>
+                </tr>
+                <tr>
+                    <td><strong>Nefarious</strong></td>
+                    <td>14 de Abril de 2023</td>
+                    <td>No dia de sua execução, um assassino em série deve passar por uma avaliação com um psiquiatra. Um duelo de fé que explora questões profundas sobre bem, mal e redenção.</td>
+                </tr>
+                <tr>
+                    <td><strong>Paulo, Apóstolo de Cristo</strong></td>
+                    <td>3 de Maio de 2018</td>
+                    <td>A jornada de transformação de Paulo de perseguidor a apóstolo. Mostra como um encontro com Jesus muda completamente uma vida.</td>
+                </tr>
+                <tr>
+                    <td><strong>O Apocalipse, A Revelação</strong></td>
+                    <td>27 de Abril de 2004</td>
+                    <td>A história do apóstolo João escrevendo o livro de Apocalipse durante a perseguição romana, oferecendo esperança e revelação do futuro.</td>
+                </tr>
+                <tr>
+                    <td><strong>The Chosen</strong></td>
+                    <td>24 de Dezembro de 2017</td>
+                    <td>Drama histórico que mostra a vida de Jesus através dos olhos dos apóstolos. Uma série de 7 temporadas que oferece uma visão autêntica e profunda do ministério de Jesus.</td>
+                </tr>
+                <tr>
+                    <td><strong>O Caso de Cristo</strong></td>
+                    <td>14 de Setembro de 2017</td>
+                    <td>Jornalista investigador explora evidências do cristianismo. Uma jornada de descoberta que questiona descrença e apresenta razões para crer.</td>
+                </tr>
+            </table>
+
+            <h3 style="margin-top: 40px;">Cartazes e Capas</h3>
+            <div class="img-container">
+                <div>
+                    <h4>Paixão de Cristo</h4>
+                    <img src="Paixao-de-cristo-poster.jpg" alt="Paixão de Cristo">
+                </div>
+                <div>
+                    <h4>Nefarious</h4>
+                    <img src="71d1043154611d3470a3c8a950aa5438b30c219380bf7626c101f7c74c8a0f38.jpg" alt="Nefarious">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="quiz" class="quiz-section">
+        <div id="quizStart">
+            <h2>Quiz Interativo</h2>
+            <p>Teste seus conhecimentos após explorar estes conteúdos!</p>
+            <button id="startQuizBtn" class="btn-primary">Começar Quiz</button>
+        </div>
+        <div id="quizContainer" style="display: none;">
+            <div id="quizQuestion"></div>
+        </div>
+    </section>
+
+    <footer>
+        <p>Copyright © 2026 Defesa da Fé. Todos os direitos reservados.</p>
+    </footer>
+
+    <script>
+        function showTab(tabName) {
+            // Esconder todos os tabs
+            const tabs = document.querySelectorAll('.tab-content');
+            tabs.forEach(tab => tab.classList.remove('active'));
+
+            // Remover classe active de todos os botões
+            const buttons = document.querySelectorAll('.tab-btn');
+            buttons.forEach(btn => btn.classList.remove('active'));
+
+            // Mostrar tab selecionado
+            document.getElementById(tabName).classList.add('active');
+
+            // Ativar botão clicado
+            event.target.classList.add('active');
+        }
+    </script>
+    <script src="script.js"></script>
+</body>
+</html>

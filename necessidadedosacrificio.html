@@ -29,34 +29,64 @@
         
 
     </style>
+    <link rel="stylesheet" href="paginainicial.css">
+    <link rel="stylesheet" href="animacoes.css">
+    <link rel="stylesheet" href="dark-mode.css">
     
 </head>
 <body>
+    <button id="darkModeToggle">🌙 Escuro</button>
+
     <nav>
         <ul>
-            <li><a href="paginainicial.html">Voltar</a></li>
+            <li><a href="paginainicial.html">Home</a></li>
+            <li><a href="home.html">Sobre</a></li>
+            <li><a href="apologetica.html">Apologética</a></li>
+            <li><a href="conteudos-recomendados.html">Extras</a></li>
+            <li><a href="paginainicial.html#contato">Contatos</a></li>
         </ul>
     </nav>
-    <h1><center>Sacrificio de Jesus</center></h1>
-    <h2 id="cruz-necessaria">Porque a cruz é necessária para a remissão dos pecados da humanidade?</h2>
+    <h1><center>✝️ O Sacrifício de Jesus na Cruz</center></h1>
+    <h2 id="cruz-necessaria">Por que a cruz é necessária para a remissão dos pecados da humanidade?</h2>
     <img src="./Cruz.jpg">
-    <P>A necessidade do sacrifício de Jesus na cruz fundamenta-se na intersecção entre a justiça perfeita de Deus e o seu amor incondicional pela humanidade. O pecado introduziu uma separação espiritual e uma dívida que o ser humano, por sua natureza imperfeita, jamais seria capaz de quitar por conta própria. Como a justiça divina exige que toda transgressão tenha uma consequência, estabeleceu-se que o salário do pecado seria a morte. Para não condenar a humanidade à separação eterna, Deus enviou Jesus para atuar como o substituto perfeito, um cordeiro imaculado que assumiria sobre si o castigo que caberia aos homens. Na cruz, ocorre o que os teólogos chamam de "a grande troca": Jesus, que não conheceu pecado, recebe a condenação humana, enquanto a humanidade recebe a oportunidade de ser declarada justa diante de Deus. Esse ato não apenas satisfaz as exigências da lei, mas também serve como uma ponte de reconciliação, demonstrando que Deus prefere sofrer em si mesmo as consequências do erro humano a desistir de sua criação. Assim, a cruz não é apenas um instrumento de execução, mas o altar onde o perdão foi conquistado, garantindo que a vida eterna e a comunhão com o Criador fossem restauradas através de um sacrifício definitivo aboliu a necessidade de qualquer outro rito de expiação.<br> Veja mais:<p><a href="https://jamanetwork.com/journals/jama/article-abstract/403315">Clique para ver a descrição medica da morte de Jesus Cristo</a>
-    <hr>
     
-   
+    <section style="max-width: 1000px; margin: 40px auto; padding: 30px;">
+        <h3 style="color: #667eea; font-size: 24px; margin-bottom: 20px;">O Fundamento Teológico</h3>
+        <p style="line-height: 1.8; font-size: 16px; color: #333;">
+            A necessidade do sacrifício de Jesus na cruz fundamenta-se em um princípio eterno: a justiça divina exige redenção pelos pecados. A Bíblia afirma que "o salário do pecado é a morte" (Romanos 6:23). O pecado criou uma separação entre Deus e a humanidade, uma dívida que nenhum ser humano poderia pagar por conta própria.
+        </p>
+        
+        <p style="line-height: 1.8; font-size: 16px; color: #333; margin-top: 20px;">
+            Deus, em sua infinita misericórdia, ofereceu uma solução: Jesus Cristo, o Filho de Deus, assumiu sobre si a culpa da humanidade. Na cruz, ocorre "a grande troca": Jesus, que não conheceu pecado, recebe a condenação que caberia aos homens, enquanto a humanidade recebe a oportunidade de ser declarada justa diante de Deus.
+        </p>
 
+        <p style="line-height: 1.8; font-size: 16px; color: #333; margin-top: 20px;">
+            Como profetizado em Isaías 53:5: <span style="font-style: italic; color: #667eea;">
+            "Mas ele foi ferido por causa das nossas transgressões, e moído por causa das nossas iniquidades; o castigo que nos traz a paz estava sobre ele, e pelas suas pisaduras fomos sarados."
+            </span>
+        </p>
 
-</P>
- <h3>Pesquisa de satisfação</h3>
-<form id="formulario">
-    <input type="text"  name="name">
-</form>
-
-    <button> Limpar</button>
-    <button> Enviar</button>
+        <p style="line-height: 1.8; font-size: 16px; color: #333; margin-top: 20px;">
+            A cruz não é simplesmente um instrumento de execução, mas o altar onde o perdão foi conquistado. Através do sacrifício de Jesus, a vida eterna e a comunhão com o Criador foram restauradas, selando um acordo eterno entre Deus e a humanidade. Este é o cerne do Evangelho: reconciliação, redenção e salvação.
+        </p>
+    </section>
+ <h3>Questionário Interativo</h3>
+    <section id="quiz" class="quiz-section">
+        <div id="quizStart">
+            <h2>Quiz Interativo</h2>
+            <p>Teste seus conhecimentos sobre o sacrifício de Jesus!</p>
+            <button id="startQuizBtn" class="btn-primary">Começar Quiz</button>
+        </div>
+        <div id="quizContainer" style="display: none;">
+            <div id="quizQuestion"></div>
+        </div>
+    </section>
     
-</P>
+    <footer style="margin-top: 60px; padding: 20px; text-align: center; color: #666; font-size: 12px; border-top: 1px solid #ccc;">
+        <p>Copyright © 2026 Defesa da Fé. Todos os direitos reservados.</p>
+    </footer>
 <a href="paginainicial.html">Voltar para a página principal</a>
 
+<script src="script.js"></script>
 </body>
 </html>
